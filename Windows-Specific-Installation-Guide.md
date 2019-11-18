@@ -71,6 +71,7 @@ Now, test the imports to make sure everything is loading correctly. Type:
 If there are any issues, you'll know what's causing it. 
 
 If you can't import tensorflow, or it doesn't seem to work with CUDA, try downgrading to tensorflow 1.4:
+
 `pip3 install --upgrade --ignore-installed tensorflow-gpu==1.4`
 
 `pip3 uninstall numpy`
