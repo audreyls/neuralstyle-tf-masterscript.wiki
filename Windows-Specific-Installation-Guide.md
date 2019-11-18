@@ -89,7 +89,7 @@ Now download the model: [VGG-19](http://www.vlfeat.org/matconvnet/models/imagene
 Move the model to the neural-style install directory (again, like `C:/python/ns`)
 
 ### 7. ImageMagick, waifu2x, ffmpeg
-Download all three from the links in the Dependencies section above. 
+Download all three from the links in the repository's Dependencies section. 
 
 **ImageMagick**: Make sure legacy components are installed
 
