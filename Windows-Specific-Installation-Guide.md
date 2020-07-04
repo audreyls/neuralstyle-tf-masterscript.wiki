@@ -36,6 +36,8 @@ Open Git for Windows, and type:
 
 `cd C:/python`
 
+Note: If python does not launch, restart Git for Windows and type 'alias python='winpty python.exe' and try again.
+
 `pip3 install numpy-1.14.6+mkl-cp35-cp35m-win_amd64`
 
 `pip3 install opencv_python-3.4.3+contrib-cp35-cp35m-win_amd64`
