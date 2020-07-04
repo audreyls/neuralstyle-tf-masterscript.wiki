@@ -42,6 +42,12 @@ Open Git for Windows, and type:
 
 `pip3 install scipy-1.1.0-cp35-cp35m-win_amd64`
 
+If the last two don't work, try grabbing them this way:
+
+`pip3 install opencv_python`
+
+`pip3 install scipy`
+
 Then close down the command line and reopen it, before typing:
 
 `pip3 install --upgrade tensorflow-gpu`
