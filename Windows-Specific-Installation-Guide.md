@@ -60,6 +60,18 @@ _Note_: If python does not launch, restart Git for Windows and type `alias pytho
 
 `import tensorflow as tf`
 
+_Note_: If you can't import tensorflow, or it doesn't seem to work with CUDA, try downgrading to tensorflow 1.4 and reinstalling numpy:
+
+`pip3 install --upgrade --ignore-installed tensorflow-gpu==1.4`
+
+`pip3 uninstall numpy`
+
+`cd C:/python`
+
+`pip3 install numpy-1.14.6+mkl-cp35-cp35m-win_amd64.whl`
+
+After tensorflow imports successfully, check the rest:
+
 `import numpy as np`
 
 `import scipy.io`
@@ -77,16 +89,6 @@ _Note_: If python does not launch, restart Git for Windows and type `alias pytho
 `import os`
 
 If there are any issues, you'll know what's causing it. 
-
-If you can't import tensorflow, or it doesn't seem to work with CUDA, try downgrading to tensorflow 1.4:
-
-`pip3 install --upgrade --ignore-installed tensorflow-gpu==1.4`
-
-`pip3 uninstall numpy`
-
-`cd C:/python`
-
-`pip3 install numpy-1.14.6+mkl-cp35-cp35m-win_amd64.whl`
 
 ### 6. Neural Style
 [Download neural-style-tf](https://github.com/cysmith/neural-style-tf)
